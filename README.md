@@ -6,7 +6,7 @@ Claude Code and Codex marketplace for AI plugins published across the projects l
 >
 > **Indexed CLIs:** [`wb`](https://github.com/sneat-dev/wb), [`synchestra`](https://github.com/synchestra-io/synchestra), [`datatug`](https://github.com/datatug/datatug-cli), [`ingitdb`](https://github.com/ingitdb/ingitdb-cli), [`sneat-go-cli`](https://github.com/sneat-co/sneat-go-cli) _(planned)_.
 >
-> **Looking for SpecScore plugins?** `specscore` and `specstudio` moved to their own dedicated marketplace at [`specscore/ai-marketplace`](https://github.com/specscore/ai-marketplace) on 2026-05-18 — symmetric with the standard's home at [`specscore.md`](https://specscore.md) and SpecScore Studio at [`specscore.studio`](https://specscore.studio).
+> **Looking for SpecsCore plugins?** `specscore` and `specstudio` moved to their own dedicated marketplace at [`specscore/ai-marketplace`](https://github.com/specscore/ai-marketplace) on 2026-05-18 — symmetric with the standard's home at [`specscore.md`](https://specscore.md) and SpecsCore Studio at [`specscore.studio`](https://specscore.studio).
 
 ## Install
 
@@ -58,9 +58,9 @@ session startup.
 |---|---|---|
 | `synchestra` | `/plugin install synchestra@sneat-co` | [ai-plugin-synchestra](https://github.com/synchestra-io/ai-plugin-synchestra) |
 
-### [SpecScore](https://specscore.md) *(moved to dedicated marketplace)*
+### [SpecsCore](https://specscore.md) *(moved to dedicated marketplace)*
 
-The SpecScore-aligned plugins (`specscore`, `specstudio`) moved to [`specscore/ai-marketplace`](https://github.com/specscore/ai-marketplace) on 2026-05-18 — symmetric with [`specscore.md`](https://specscore.md) (the standard) and [`specscore.studio`](https://specscore.studio) (the editor). To install them:
+The SpecsCore-aligned plugins (`specscore`, `specstudio`) moved to [`specscore/ai-marketplace`](https://github.com/specscore/ai-marketplace) on 2026-05-18 — symmetric with [`specscore.md`](https://specscore.md) (the standard) and [`specscore.studio`](https://specscore.studio) (the editor). To install them:
 
 ```
 /plugin marketplace add specscore/ai-marketplace
