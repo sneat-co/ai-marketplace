@@ -138,7 +138,7 @@ Currently README-only. When implementation begins, the cleanest path is to start
 ## Open questions
 
 - **datatug-io deployment.** The datatug.io site currently has no deployment configuration (`firebase.json`, `vercel.json`, etc.). Once a host is chosen, ensure `/install/get-cli` is served with `Content-Type: text/x-shellscript` (the curl-pipe-to-sh flow works regardless of content-type, but proper headers improve `curl -O` ergonomics and editor previews).
-- **specscore `/install/` canonical.** specscore.md uses site-wide `trailingSlash: false`, so `/install` is canonical and `/install/` 301-redirects to it (opposite of datatug.io and synchestra.io, which use `/install/` canonical). Both URLs work everywhere, but the redirect direction differs by site. Unifying specscore to trailing-slash canonical would either require flipping `trailingSlash` globally (affects every page) or restructuring `install.md` → `install/index.md` (site-generator change). Low priority — both URLs already resolve correctly.
+- **specscore `/install/` canonical.** specscore.org uses site-wide `trailingSlash: false`, so `/install` is canonical and `/install/` 301-redirects to it (opposite of datatug.io and synchestra.io, which use `/install/` canonical). Both URLs work everywhere, but the redirect direction differs by site. Unifying specscore to trailing-slash canonical would either require flipping `trailingSlash` globally (affects every page) or restructuring `install.md` → `install/index.md` (site-generator change). Low priority — both URLs already resolve correctly.
 - **Plugin install verification.** Every AI-facing CLI has an `install` skill (`{cli}:install`). Manual smoke-test of each skill against this matrix would catch any drift.
 
 ## Maintenance
